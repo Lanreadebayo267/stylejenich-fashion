@@ -4,7 +4,7 @@ function Footer() {
       <div className="container">
         <div className="footer-content">
           <span className="footer-mark">SJ</span>
-          <p className="copyright">© 2025 StyleJenich Fashion. All rights reserved.</p>
+          <p className="copyright">© {new Date().getFullYear()} StyleJenich Fashion. All rights reserved.</p>
         </div>
       </div>
       <p className="footer-connect">Connect with us</p>
