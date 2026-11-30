@@ -7,7 +7,7 @@ interface StitchDividerProps {
  * major sections instead of a plain hairline rule.
  */
 function StitchDivider({ variant = 'light' }: StitchDividerProps) {
-  const stroke = variant === 'dark' ? '#b8923f' : '#2c1832';
+  const stroke = variant === 'dark' ? '#b8923f' : '#0d0d0d';
   const bg = variant === 'dark' ? 'stitch-divider--dark' : 'stitch-divider--light';
 
   return (

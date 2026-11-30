@@ -1,13 +1,13 @@
 :root {
-  --ink: #1e1a1d;
+  --ink: #1a1a1a;
   --parchment: #f4efe4;
   --parchment-dim: #ece4d3;
-  --plum: #2c1832;
-  --plum-deep: #1f1024;
+  --plum: #0d0d0d;
+  --plum-deep: #050505;
   --gold: #b8923f;
   --gold-light: #d4b876;
   --emerald: #14453a;
-  --text-soft: #5c5259;
+  --text-soft: #5a5650;
 
   --display: 'Fraunces', serif;
   --body: 'Work Sans', sans-serif;
@@ -97,7 +97,7 @@ header {
 }
 
 header.scrolled {
-  background-color: rgba(44, 24, 50, 0.96);
+  background-color: rgba(13, 13, 13, 0.96);
   border-bottom-color: rgba(184, 146, 63, 0.35);
 }
 
