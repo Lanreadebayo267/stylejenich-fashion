@@ -6,7 +6,7 @@ import GalleryPage from './components/GalleryPage';
 import AboutPage from './components/AboutPage';
 import ContactPage from './components/ContactPage';
 import Footer from './components/Footer';
-
+import HelixChat from './components/HelixChat';
 
 function App() {
   const [activePage, setActivePage] = useState<PageId>('home');
@@ -19,13 +19,17 @@ function App() {
   return (
     <>
       <Header activePage={activePage} onNavigate={navigate} />
+
       <main>
         {activePage === 'home' && <HomePage onNavigate={navigate} />}
         {activePage === 'gallery' && <GalleryPage />}
         {activePage === 'about' && <AboutPage />}
         {activePage === 'contact' && <ContactPage />}
       </main>
+
       <Footer />
+
+      <HelixChat />
     </>
   );
 }
