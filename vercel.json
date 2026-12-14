@@ -1,0 +1,8 @@
+﻿{
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "https://helix-ai-business-assistant.onrender.com/api/$1"
+    }
+  ]
+}
