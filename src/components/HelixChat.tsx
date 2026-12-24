@@ -256,16 +256,7 @@ function HelixChat() {
                 <div className="helix-chat__bubble">
                   {message.content}
                 </div>
-
-                {message.role === 'assistant' &&
-                  message.answerable === false && (
-                    <p className="helix-chat__notice">
-                      I couldn't find a reliable answer in the available
-                      business information. Please contact StyleJenich
-                      directly for confirmation.
-                    </p>
-                  )}
-
+                
                 {message.role === 'assistant' &&
                   message.sources &&
                   message.sources.length > 0 && (
